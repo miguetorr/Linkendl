@@ -1,0 +1,8 @@
+# Dependencias del proyecto de automatización de LinkedIn
+# Instalar con: pip install -r requirements.txt
+
+# Selenium - Para automatización web
+selenium>=4.15.0
+
+# WebDriver Manager - Para gestionar automáticamente los drivers de Chrome
+webdriver-manager>=4.0.1
